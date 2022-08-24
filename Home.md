@@ -1,10 +1,10 @@
 Floorp ブラウザーの Wiki へようこそ！
 
-1. Floorp のリポジトリ構造について
+1. Floorp のリポジトリについて
 
 2. Floorp でのプルリクエストやコミットの書き方
 
-3. Floorp とオープンソースプロジェクト
+3. [Floorp とオープンソースライセンス](https://github.com/Floorp-Projects/Floorp/wiki/Floorp-%E3%81%A8%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
 
 4. ロードマップ
 
