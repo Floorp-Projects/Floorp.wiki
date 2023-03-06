@@ -153,10 +153,10 @@ tar -xvf ~/clang15.tar.zst -C ~/clang-15
 
 mozconfigに下記の内容を追加します。
 ```
-export CC="C:/Users/<ユーザーディレクトリ名>/clang-15/bin/clang-cl"
-export CXX="C:/Users/<ユーザーディレクトリ名>/clang-15/bin/clang-cl"
-export HOST_CC="C:/Users/<ユーザーディレクトリ名>/clang-15/bin/clang-cl"
-export HOST_CXX="C:/Users/<ユーザーディレクトリ名>/clang-15/bin/clang-cl"
+export CC="C:/Users/<ユーザーディレクトリ名>/clang-15/clang/bin/clang-cl"
+export CXX="C:/Users/<ユーザーディレクトリ名>/clang-15/clang/bin/clang-cl"
+export HOST_CC="C:/Users/<ユーザーディレクトリ名>/clang-15/clang/bin/clang-cl"
+export HOST_CXX="C:/Users/<ユーザーディレクトリ名>/clang-15/clang/bin/clang-cl"
 export CFLAGS="-Wno-int-conversion"
 ```
 
