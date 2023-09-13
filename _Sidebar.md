@@ -2,10 +2,10 @@ Floorp Source Tree Documentation
 # Overview
 
 ## Developers Documentation
-- [Getting Started](developers-getting-started.md)
-- [Building Floorp on Windows](developers-building-windows.md)
-- [Building Floorp on macOS](developers-building-macos.md)
-- [Building Floorp on Linux](developers-building-linux.md)
+- [Getting Started](developers-getting-started)
+- [Building Floorp on Windows](developers-building-windows)
+- [Building Floorp on macOS](developers-building-macos)
+- [Building Floorp on Linux](developers-building-linux)
 
 ## For code contributors
 coming soon...
