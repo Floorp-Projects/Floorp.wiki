@@ -24,11 +24,11 @@ Build from source code. You can build Floorp on Windows, macOS, and Linux. Pleas
 
 Before making a contribution, please read building instructions for your platform:
 
-- [on Windows](building/windows.md)
+- [on Windows](developers-building-windows.md)
 
-- [on macOS](building/macos.md)
+- [on macOS](developers-building-macos.md)
 
-- [on Linux](building/linux.md)
+- [on Linux](developers-building-linux.md)
 
 ## How do I contribute to Floorp?
 

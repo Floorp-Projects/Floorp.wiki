@@ -10,7 +10,7 @@ Also, components created by third parties are redistributed in accordance with t
 ## For code contributors
 
 ### Contributing to Floorp with patches
-[Getting Started](developers/getting-started.md)
+[Getting Started](getting-started.md)
 
 ## How do I report a bug?
 
