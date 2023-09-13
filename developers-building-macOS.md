@@ -14,7 +14,7 @@
    - [Brew](https://brew.sh/)
     Firefox needs some dependencies. You can install dependencies by using Brew.
 
-   - [git](https://git-scm.com/download/win)
+   - [git](https://git-scm.com/download/mac)
     Clone the Floorp repository & Send patches to GitHub.
 
    - [Xcode](https://apps.apple.com/jp/app/xcode/id497799835?mt=12)
@@ -35,7 +35,7 @@
 
 2. Clone the Floorp repository.
 
-   If you want to contribute to Floorp, Please read [Getting Started](../getting-started.md). This page is helpful for you.
+   If you want to contribute to Floorp, Please read [Getting Started](getting-started). This page is helpful for you.
 
    ```shell
    git clone https://github.com/Floorp-Projects/Floorp.git
@@ -76,4 +76,4 @@
 
 - The time is coming! Hack Floorp!
 
-   - [How to hack Floorp](../hacking.md)
+   - [How to hack Floorp](hacking)

@@ -26,7 +26,7 @@
 
 2. Clone the Floorp repository.
 
-   If you want to contribute to Floorp, Please read [Getting Started](../getting-started.md). This page is helpful for you.
+   If you want to contribute to Floorp, Please read [Getting Started](getting-started). This page is helpful for you.
 
    ```shell
    git clone https://github.com/Floorp-Projects/Floorp.git
@@ -67,4 +67,4 @@ Congratulations! You have successfully built Floorp on Windows!
 
 - The time is coming! Hack Floorp!
 
-   - [How to hack Floorp](../hacking.md)
+   - [How to hack Floorp](hacking)
