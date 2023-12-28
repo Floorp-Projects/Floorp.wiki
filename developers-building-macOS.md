@@ -39,6 +39,7 @@
 
    ```shell
    git clone https://github.com/Floorp-Projects/Floorp.git
+   git submodule update --init --recursive
    ```
 
 3. Run the following command to install the dependencies.
