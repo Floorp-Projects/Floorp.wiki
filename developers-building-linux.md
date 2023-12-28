@@ -62,6 +62,7 @@
 4. Run the following command to build Floorp.
 
    ```shell
+   echo 'ac_add_options --with-branding=browser/branding/official' >> mozconfig
    ./mach build
    ```
 
