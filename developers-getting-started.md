@@ -40,6 +40,7 @@ It is too easy to contribute to Floorp. You can contribute to Floorp by doing th
 
    ```shell
    git clone https://github.com/<your GitHub username>/Floorp.git
+   git submodule update --init --recursive
    ```
 
 3. Create a branch for local development:
